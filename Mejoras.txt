@@ -1,0 +1,41 @@
+EVENTOS SIMULTÁNEOS
+COMPOSICIÓN PARA VISUALIZACIÓN
+VER VALORES NUMÉRICOS EN GRÁFICAS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+comando de instalación de streamlit:
+pip install streamlit numpy matplotlib scipy pandas sympy
+
+INSTALAR BIBLIOTECA plotly:
+pip install plotly
+
+COMANDO INICIAR:
+python -m streamlit run app.py
+
+
+ctrl + C: para detener simulación
+
+
+
